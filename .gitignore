@@ -1,0 +1,15 @@
+HELP.md
+target/
+*.class
+*.jar
+!target/javalab-*.jar
+.mvn/repository/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.iws
+.vscode/
+.env
+*.env
